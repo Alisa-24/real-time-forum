@@ -1,0 +1,9 @@
+# vscode 
+.vscode
+
+.env
+
+# air modules
+tmp
+
+forum.db
