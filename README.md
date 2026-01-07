@@ -22,6 +22,20 @@ This project is a full-stack SPA that demonstrates how to build a performant, mi
 - Profiles: update nickname, name, age, gender with validation
 - UI/UX: responsive layout, dark mode toggle, SPA navigation and error pages
 
+## Screenshots
+
+- Home and navigation
+
+  ![Screenshot 1](web/static/images/screenshot1.png)
+
+- Posts and comments
+
+  ![Screenshot 2](web/static/images/screenshot2.png)
+
+- Real-time chat with typing indicators
+
+  ![Screenshot 3](web/static/images/screenshot3.png)
+
 ## Tech Stack
 
 - Backend: Go 1.24 (`net/http`), Gorilla WebSocket, `golang.org/x/crypto` (bcrypt)
